@@ -1,0 +1,12 @@
+ARENAS FIGHT - ICONA APP E FAVICON
+
+Carica TUTTI i contenuti di questa cartella nella directory principale del progetto GitHub/Vercel, mantenendo questa struttura:
+- index.html
+- manifest.webmanifest
+- icons/ (tutte le immagini)
+
+Su PC: il logo viene usato come favicon nella scheda del browser.
+Su Android: apri il sito con Chrome e usa il menu > Aggiungi a schermata Home / Installa app.
+Su iPhone/iPad: apri il sito con Safari > Condividi > Aggiungi alla schermata Home.
+
+Il sito deve essere pubblicato in HTTPS. Dopo il deploy, se compare ancora la vecchia icona, svuota la cache del browser e rimuovi/aggiungi di nuovo il collegamento dalla schermata Home.

@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Arenas Fight",
+  "short_name": "Arenas Fight",
+  "description": "Arenas Fight - gioco battle arena",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#005cff",
+  "theme_color": "#005cff",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
